@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Check, ChevronDown, Copy, ExternalLink, Menu, ShieldCheck, Wallet, X } from "lucide-react";
 
-const MINT = process.env.NEXT_PUBLIC_FCR_MINT?.trim() || "";
+const MINT = "66yaATZCeRYm952nCDzEwyVeDYqPimvwwsgi1drnpump";
 const X_URL = process.env.NEXT_PUBLIC_FCR_X_URL || "#community";
 const TG_URL = process.env.NEXT_PUBLIC_FCR_TELEGRAM_URL || "#community";
 const TARGET = new Date("2027-01-03T17:00:00Z"); // Noon US Eastern (EST) on Jan 3, 2027.
