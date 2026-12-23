@@ -27,6 +27,9 @@ Restart the dev server after changing environment variables. The public `.env.ex
 
 This site does not connect to browser wallets. A MetaMask connection error in the browser is typically reported by the MetaMask extension, not by this app; disable the extension for the site to confirm.
 
+## Deploy to GitHub Pages
+The GitHub Actions workflow deploys automatically when changes are pushed to `master`. Ensure GitHub Pages is configured to use **GitHub Actions** as its build and deployment source. The build loads public settings from `.env.example`; keep secrets out of that file.
+
 ## Deploy to Vercel
 1. Push this folder to a new GitHub repository.
 2. Import the repository at https://vercel.com/new.
