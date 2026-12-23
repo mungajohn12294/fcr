@@ -13,6 +13,8 @@ cp .env.example .env.local
 npm run dev
 ```
 Open http://localhost:3000.
+Next.js does not load `.env.example` automatically; copy it to `.env.local` as shown, then restart the dev server after changing values.
+Local development serves the site at `/`. The production build uses `/fcr` as its base path for the GitHub Pages project URL.
 
 ## Configure after token deployment
 Edit `.env.local`:
@@ -21,7 +23,9 @@ NEXT_PUBLIC_FCR_MINT=YOUR_VERIFIED_SOLANA_MINT_ADDRESS
 NEXT_PUBLIC_FCR_X_URL=https://x.com/YOUR_HANDLE
 NEXT_PUBLIC_FCR_TELEGRAM_URL=https://t.me/YOUR_CHANNEL
 ```
-Restart the dev server after changing environment variables. Once a valid mint exists and a Solana market pair is indexed by DexScreener, the website attempts to display price, FDV, 24-hour volume, liquidity, and a link to the live pair. The mint address is also used for the Solana Explorer link. Until then, trading is intentionally shown as unavailable.
+Restart the dev server after changing environment variables. The public `.env.example` is safe to commit; keep `.env.local` private. Once a mint is configured, its full address is displayed and chart links are offered for Pump.fun, DexScreener, Birdeye, and Jupiter. Independently verify the mint and trading pair before using any third-party link. Market data is loaded from DexScreener and may be delayed or unavailable.
+
+This site does not connect to browser wallets. A MetaMask connection error in the browser is typically reported by the MetaMask extension, not by this app; disable the extension for the site to confirm.
 
 ## Deploy to Vercel
 1. Push this folder to a new GitHub repository.

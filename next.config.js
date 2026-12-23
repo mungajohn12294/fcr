@@ -4,8 +4,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  // If your repo URL is username.github.io/my-app, uncomment the line below:
-   basePath: '/fcr',
+  // GitHub Pages serves this project from /fcr; local development uses /.
+  basePath: process.env.NODE_ENV === 'production' ? '/fcr' : '',
 };
 
 export default nextConfig;
